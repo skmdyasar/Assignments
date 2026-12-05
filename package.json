@@ -10,8 +10,9 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.63.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/papaparse": "^5.5.2",
+    "reporting-labs": "^0.6.26",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
   },
